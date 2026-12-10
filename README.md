@@ -23,4 +23,4 @@ A classic single-player logic puzzle video game where you clear a grid of covere
 
 ## Gameplay
 
-[<video src="Videos/Gravações de Tela/minesweeper.mp4" width="320" height="340" controls></video>](https://github.com/user-attachments/assets/30cabd4c-5e44-4f93-9b7d-ce197b2cedaf)
+https://github.com/user-attachments/assets/f7eb48f6-7a72-4427-9dca-e897d78f19e8
