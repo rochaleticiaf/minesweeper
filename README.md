@@ -24,3 +24,8 @@ A classic single-player logic puzzle video game where you clear a grid of covere
 ## Gameplay
 
 https://github.com/user-attachments/assets/f7eb48f6-7a72-4427-9dca-e897d78f19e8
+
+## Diagram
+
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/rochaleticiaf/minesweeper?utm_source=readme&utm_medium=badge)
+<img width="1180" height="1640" alt="rochaleticiaf-minesweeper-diagram" src="https://github.com/user-attachments/assets/701267d6-1ef3-41da-95ca-f56a124038e2" />
